@@ -2,6 +2,13 @@
 
 An AI-powered dashboard that diagnoses outfit combinations to identify style mismatches.
 
+## Deployment
+Configuration for Vercel is available in [vercel.json](file:///c:/Users/jaffa/Mismatch%20Clothes%20Diagnosis%20System/vercel.json).
+To deploy:
+1. Push your code to GitHub.
+2. Link your repository to a new project on Vercel.
+3. Vercel will automatically detect the configuration and deploy the frontend and API.
+
 ## 🚀 Features
 - **AI-Powered Diagnosis**: Uses a Scikit-learn Random Forest model to analyze color harmony, material compatibility, and style consistency.
 - **Unified Dashboard**: Premium React (Vite) interface served directly via FastAPI.
@@ -12,7 +19,7 @@ An AI-powered dashboard that diagnoses outfit combinations to identify style mis
 - **Frontend**: React, Vite, Custom CSS
 - **Backend**: FastAPI, SQLAlchemy
 - **ML**: Scikit-Learn, Pandas, Joblib
-- **Deployment**: Render
+- **Deployment**: Vercel (Serverless Functions)
 
 ## ⚡ Quick Start
 
